@@ -1,10 +1,10 @@
 name: dependency_graph
 description: "Who imports whom in a Dart package or pub workspace, and which pub libraries it pulls in: one interactive HTML page of graphs."
-version: 0.4.0
+version: 0.4.1
 
-repository: https://github.com/AlexHCJP/dependency_graph
-homepage: https://github.com/AlexHCJP/dependency_graph
-issue_tracker: https://github.com/AlexHCJP/dependency_graph/issues
+repository: https://github.com/bangertstudio-kz/dependency_graph
+homepage: https://github.com/bangertstudio-kz/dependency_graph
+issue_tracker: https://github.com/bangertstudio-kz/dependency_graph/issues
 topics:
   - dependency-graph
   - visualization

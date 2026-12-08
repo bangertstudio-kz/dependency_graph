@@ -15,23 +15,23 @@
   <a href="https://pub.dev/packages/dependency_graph">
     <img src="https://img.shields.io/pub/dm/dependency_graph?style=flat&color=blue&logo=dart&label=Downloads" alt="Pub Monthly Downloads" />
   </a>
-  <a href="https://github.com/AlexHCJP/dependency_graph">
-    <img src="https://img.shields.io/github/stars/AlexHCJP/dependency_graph?style=flat&logo=github&colorB=deeppink&label=Stars" alt="Star on Github" />
+  <a href="https://github.com/bangertstudio-kz/dependency_graph">
+    <img src="https://img.shields.io/github/stars/bangertstudio-kz/dependency_graph?style=flat&logo=github&colorB=deeppink&label=Stars" alt="Star on Github" />
   </a>
-  <a href="https://github.com/AlexHCJP/dependency_graph">
-    <img src="https://img.shields.io/github/forks/AlexHCJP/dependency_graph?color=orange&label=Forks&logo=github" alt="Forks on Github" />
+  <a href="https://github.com/bangertstudio-kz/dependency_graph">
+    <img src="https://img.shields.io/github/forks/bangertstudio-kz/dependency_graph?color=orange&label=Forks&logo=github" alt="Forks on Github" />
   </a>
-  <a href="https://github.com/AlexHCJP/dependency_graph/graphs/contributors">
-    <img src="https://img.shields.io/github/contributors/AlexHCJP/dependency_graph?style=flat&logo=github&colorB=yellow&label=Contributors" alt="Contributors" />
+  <a href="https://github.com/bangertstudio-kz/dependency_graph/graphs/contributors">
+    <img src="https://img.shields.io/github/contributors/bangertstudio-kz/dependency_graph?style=flat&logo=github&colorB=yellow&label=Contributors" alt="Contributors" />
   </a>
-  <a href="https://github.com/AlexHCJP/dependency_graph/issues">
-    <img src="https://img.shields.io/github/issues/AlexHCJP/dependency_graph?label=Issues&logo=github&color=purple" alt="Issues" />
+  <a href="https://github.com/bangertstudio-kz/dependency_graph/issues">
+    <img src="https://img.shields.io/github/issues/bangertstudio-kz/dependency_graph?label=Issues&logo=github&color=purple" alt="Issues" />
   </a>
-  <a href="https://github.com/AlexHCJP/dependency_graph">
-    <img src="https://img.shields.io/github/languages/code-size/AlexHCJP/dependency_graph?logo=github&color=blue&label=Size" alt="Code size" />
+  <a href="https://github.com/bangertstudio-kz/dependency_graph">
+    <img src="https://img.shields.io/github/languages/code-size/bangertstudio-kz/dependency_graph?logo=github&color=blue&label=Size" alt="Code size" />
   </a>
-  <a href="https://github.com/AlexHCJP/dependency_graph/blob/HEAD/LICENSE">
-    <img src="https://img.shields.io/github/license/AlexHCJP/dependency_graph?label=License&color=red&logo=Leanpub" alt="License" />
+  <a href="https://github.com/bangertstudio-kz/dependency_graph/blob/HEAD/LICENSE">
+    <img src="https://img.shields.io/github/license/bangertstudio-kz/dependency_graph?label=License&color=red&logo=Leanpub" alt="License" />
   </a>
   <a href="https://pub.dev/packages/dependency_graph">
     <img src="https://img.shields.io/badge/Platform-macOS%20%7C%20Windows%20%7C%20Linux-blue.svg?logo=dart" alt="Platform" />

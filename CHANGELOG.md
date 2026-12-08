@@ -1,3 +1,7 @@
+## 0.4.1
+
+- Repository moved to https://github.com/bangertstudio-kz/dependency_graph
+
 ## 0.4.0
 
 - README: the configuration table shows the min and max of every setting.
